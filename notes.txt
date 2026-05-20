@@ -1,0 +1,47 @@
+->What is Number?
+A number is a mathematical object used to count, measure, and label. 
+It is a fundamental concept in mathematics and can be classified into various types, such as natural numbers, integers, rational numbers, real numbers, and complex numbers. 
+Each type of number has its own properties and uses in different mathematical contexts.
+
+->Digits vs Numbers:
+Digits are the individual symbols used to represent numbers. 
+        For example, in the decimal system, the digits are 0, 1, 2, 3, 4, 5, 6, 7, 8, and 9. 
+Numbers, on the other hand, are formed by combining these digits. 
+        For instance, the number 123 is made up of the digits 1, 2, and 3. 
+While digits are the building blocks of numbers, numbers themselves can represent a wide range of values and concepts in mathematics.
+
+->Number line:
+A number line is a visual representation of numbers on a straight line.
+Numbers increase in value as you move to the right and decrease as you move to the left.
+right side of the number line represents positive numbers, while the left side represents negative numbers.
+The point at which the number line intersects with zero is called the origin.
+
+->Comparing Numbers:
+Comparing numbers involves determining the relationship between two or more numbers to see which is greater, smaller
+, or if they are equal.
+This can be done using various symbols such as:
+- Greater than (>): Indicates that one number is larger than another. For example, 5 > 3 means 5 is greater than 3.
+- Less than (<): Indicates that one number is smaller than another. For example, 2
+    < 4 means 2 is less than 4.
+- Equal to (=): Indicates that two numbers are the same. For example, 7 = 7 means both numbers are equal.
+
+->Rules on Numberline:
+a number on right is always greater than a number on left.
+a number on left is always smaller than a number on right.
+a number is always equal to itself.
+
+->Types of Numbers:
+1. Natural Numbers: These are the counting numbers starting from 1, 2, 3, and so on. They do not include zero or negative numbers.
+2. Integers: These include all whole numbers, both positive and negative, as well as zero. For example, -3, -2, -1, 0, 1, 2, 3.
+3. Rational Numbers: These are numbers that can be expressed as a fraction of two integers,
+        where the denominator is not zero. 
+        For example, 1/2, -3/4, and 5 are rational numbers.
+4. Irrational Numbers: These are numbers that cannot be expressed as a fraction of two integers. 
+        They have non-repeating, non-terminating decimal expansions. 
+        Examples include π (pi) and √2 (the square root of 2).
+5. Real Numbers: These include all rational and irrational numbers.
+6. Complex Numbers: These are numbers that consist of a real part and an imaginary part. 
+        They are typically expressed in the form a + bi, where a is the real part and bi is the imaginary part. 
+        For example, 3 + 4i is a complex number.
+7.Whole Numbers: These are the natural numbers along with zero. 
+        For example, 0, 1, 2, 3, and so on.
